@@ -1,0 +1,8 @@
+title,app_141 test scaled
+rows,863
+time_start,518700
+time_end,777300
+cpu_min,0.2544031542865262
+cpu_max,0.8018546036519785
+mem_min,0.4928232494300826
+mem_max,0.8422728800011686

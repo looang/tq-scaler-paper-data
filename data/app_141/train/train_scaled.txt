@@ -1,0 +1,8 @@
+title,app_141 train scaled
+rows,1441
+time_start,86400
+time_end,518400
+cpu_min,0.0
+cpu_max,0.9999999999999999
+mem_min,0.0
+mem_max,1.0

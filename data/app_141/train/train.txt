@@ -1,0 +1,8 @@
+title,app_141 train
+rows,1441
+time_start,86400
+time_end,518400
+cpu_min,47.0
+cpu_max,506786.0
+mem_min,198.0
+mem_max,1437687.0
