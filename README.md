@@ -1,6 +1,18 @@
-# Alibaba Cluster Trace 2018 Data Preprocessing
+# Alibaba Cluster Trace 2018 Package
 
-## 1. Container Metadata Cleaning
+This directory collects the Alibaba Cluster Trace 2018 preprocessing script, the cleaned application-level data used in the paper, and the offline result materials derived from those data.
+
+## Directory Overview
+
+- `clean_ali.py`: container metadata and usage aggregation script
+- `data_pre.py`: downstream data preparation script
+- `data/`: copied application-level datasets used in the experiments
+- `offline_prediction/`: offline benchmark results for the 25-app experiment
+- `offline_prediction_7230/`: `app_7230` visualization figures used in the paper
+
+## Original Preprocessing Notes
+
+### 1. Container Metadata Cleaning
 
 The container metadata is loaded and only records with
 `status == "started"` are retained. The fields `container_id` and
